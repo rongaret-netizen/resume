@@ -1,0 +1,247 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f5f7fa;
+}
+
+/* main content */
+
+.main {
+display: flex;
+flex-direction: row-reverse;
+background: #FFFFFF;
+box-shadow: 6px 6px 20px rgba(0, 0, 0, 0.1);
+width: 1000px;
+margin: 0 auto;
+}
+
+
+/* main content styles */
+.main_content {
+    background-color: #fff;
+    padding: 105px 90px;
+    /* padding: 100px 90px 300px 60px; */
+}
+
+/* about styles */
+
+
+.about_position {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 17px;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    color: #000000;
+    
+   
+}
+
+.about_name {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 55px;    
+    color: #000000;    
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.about_description {
+width: 400px;
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 24px;
+text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.about_me {
+    margin-bottom: 40px;
+}
+
+.projects {
+margin-bottom: 40px;
+}
+
+.line {
+    font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+color: #000000;
+}
+
+.work_list_item {
+    font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 24px;
+color: #595959;
+text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* .border {
+    font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 24px;
+color: #595959;
+border: 1px solid #000000;
+text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+} */
+
+/* sidebar styles */
+.sidebar {
+background-color: #1E2939;
+padding-top: 40px;
+width: 370px;
+margin-right: 20px;
+}
+
+
+.title {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 27px;   
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.p_list {
+    padding: 0;
+    margin-left: 15px;
+}
+
+.project_item,
+.project_bracket {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    color: #000000;
+}
+
+.link,
+.link_2 {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #595959;
+}
+
+.link_2 {
+    margin-left: 10px;
+}
+
+
+.photo {
+    width: 370px;
+    margin-bottom: 50px;
+}
+
+/* .work_position {
+    font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 20px;
+color: #000000;
+} */
+
+.work_list {
+    padding: 0;
+    margin: 20px;
+}
+
+
+/* type */
+.type {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    color: #FFFFFF;
+    margin-right: 5px;
+}
+
+/* contact  */
+.contact_link {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    text-decoration-line: underline;
+    color: #FFFFFF;
+    opacity: 0.5;
+}
+
+.ul {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #FFFFFF;
+    padding: 0;
+    margin-left: 16px;
+}
+
+.ul_dot {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    color: #FB6D3A;
+}
+
+.ul_text {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #FFFFFF;
+}
+
+.orange {
+    font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 20px;
+color: #FB6D3A;
+}
+
+.date {
+    font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+color: #A8A8A8;
+
+}
+
+
+/* Sidebar title/ */
+.sidebar_title {
+    color: #ffffff;
+    
+font-style: normal;
+font-weight: 700;
+font-size: 22px;
+line-height: 27px;
+margin-bottom: 10px;
+}
+
+/* Contacts */
+.contacts,
+.tech_skills,
+.soft_skills {
+    margin-left: 40px;
+}
+
+.contacts {
+    margin-bottom: 50px;
+}
+
+.tech_skills {
+    margin-bottom: 45px;
+}
+
